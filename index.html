@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Control de Certificado</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        background: #f2f5f9;
+    }
+
+    /* Barra superior vacía (donde irían los logos) */
+    .top-bar {
+        height: 120px;
+        background: #ffffff;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+	padding-left: 40px;
+    }
+
+    .top-bar-inner {
+        width: 900px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    /* “Lugar” donde irían logos, pero vacío */
+    .logo-placeholder {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        border: 1px dashed #d0d0d0;
+        background: #fafafa;
+    }
+
+    .content-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 40px 15px;
+    }
+
+    .card {
+        width: 900px;
+        background: #f7fbff;
+        border-radius: 6px;
+        padding: 40px 60px 60px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 30px;
+        color: #0c7ed9;
+        margin-top: 10px;
+        margin-bottom: 40px;
+        font-weight: 600;
+    }
+
+    .linea {
+        color: #666;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .linea b {
+        font-weight: 600;
+    }
+
+    .num {
+        margin-top: 10px;
+        font-size: 15px;
+        color: #777;
+        font-weight: 600;
+    }
+
+    .fecha {
+        margin-top: 10px;
+        font-size: 15px;
+        color: #666;
+    }
+
+    .footer {
+        margin-top: 45px;
+        font-size: 13px;
+        color: #999;
+    }
+
+    .footer a {
+        color: #0c7ed9;
+        text-decoration: none;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="top-bar-inner">
+        <!-- Lugares vacíos donde estarían los logos -->
+    <img src="https://mi.econ.uba.ar/assets/images/logo_uba2.png" alt="" style="max-width: 70px;">
+    <img src="	https://mi.econ.uba.ar/assets/images/logo_FCE_sin_fondo.png" style="max-width: 70px;">
+    </div>
+</div>
+
+<div class="content-wrapper">
+    <div class="card">
+
+        <h1>Control de Certificado de Examen</h1>
+
+        <div class="linea">
+            El/la profesor/a <b>QUISPE QUINTANA VERONIKA LISSETH</b> a cargo de la asignatura
+            <b>TECNOL. DE LOS COMPUTAD. Y SIST. OPER.</b> Curso No.: <b>2</b> CERTIFICA que el alumno/a <b>ALVAREZ ARENA NICOLAS ROBERTO</b> con documento DNI/LE/LC <b>36.914.901</b>, registro <b>875.052</b> ha rendido examen parcial/final en la fecha <b>18/11/2025</b>.
+        </div>
+
+        <div class="footer">
+            © 2020 miEcont<br>
+            <a href="#">FCE - UBA</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
